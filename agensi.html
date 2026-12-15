@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Agensi Bantuan Kerajaan | MyKasihCare</title>
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="theme.css?v=4">
+<link rel="stylesheet" href="ui.css?v=4">
+<script src="https://unpkg.com/lucide@0.400.0/dist/umd/lucide.min.js" integrity="sha384-8aPDSS8PITpbbP5u/xl0pTc7N8yU/dHjXBQwa2hJzZ2FEFd73n1pK5dSgaIYSZOf" crossorigin="anonymous"></script>
+</head>
+<body data-page="agensi">
+<div id="header"></div>
+<main>
+
+<section class="phead">
+  <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=1600&q=75&auto=format&fit=crop" alt="">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Utama</a> / Agensi kerajaan</div>
+    <h1>Bantuan kerajaan yang <em>mungkin</em> anda layak.</h1>
+    <p class="lede">MyKasihCare bukan satu-satunya tempat mengadu. Direktori ini merumuskan bantuan kerajaan yang paling kerap ditanya, dengan pautan ke portal rasmi masing-masing.</p>
+    <div class="acts"><a class="btn bata" href="#semak">Semak kelayakan <svg data-lucide="arrow-down"></svg></a></div>
+  </div>
+</section>
+
+<section class="sec" id="semak"><div class="wrap">
+  <div class="elig">
+    <div>
+      <h2>Semak dalam 30 saat</h2>
+      <p style="margin-top:14px">Jawab dua soalan. Kami tandakan bantuan yang mungkin sesuai dalam senarai di bawah. Tiada maklumat disimpan.</p>
+      <p class="note" style="color:#8FB3B7">Ini panduan awal sahaja. Kelayakan sebenar ditentukan oleh agensi.</p>
+    </div>
+    <div>
+      <label>1. Siapa dalam isi rumah anda? <small style="color:#9FC0C3">(pilih semua yang berkaitan)</small></label>
+      <div class="tagset" id="tags">
+        <button type="button" data-v="warga">Warga emas</button><button type="button" data-v="oku">OKU</button><button type="button" data-v="tunggal">Ibu / bapa tunggal</button>
+        <button type="button" data-v="sakit">Pesakit kronik</button><button type="button" data-v="sekolah">Anak bersekolah</button><button type="button" data-v="kerja">Hilang pekerjaan</button><button type="button" data-v="islam">Beragama Islam (asnaf)</button>
+      </div>
+      <label for="income">2. Pendapatan isi rumah sebulan</label>
+      <select id="income"><option value="b40">Bawah RM 2,500</option><option value="b40">RM 2,500 hingga RM 5,000</option><option value="">Lebih RM 5,000</option></select>
+      <button class="btn bata" type="button" id="check" style="margin-top:20px">Semak kelayakan</button>
+      <div class="elig-out" id="elig-out" hidden><svg data-lucide="sparkles"></svg><span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec tight" id="senarai"><div class="wrap">
+  <div class="toolbar">
+    <div class="chips" data-target="#dir" data-counts role="group" aria-label="Tapis agensi">
+      <button class="chip on" data-filter="semua">Semua</button>
+      <button class="chip" data-filter="tunai">Tunai & sara hidup</button>
+      <button class="chip" data-filter="kesihatan">Kesihatan</button>
+      <button class="chip" data-filter="pendidikan">Pendidikan</button>
+      <button class="chip" data-filter="zakat">Zakat</button>
+      <button class="chip" data-filter="pekerja">Pekerja</button>
+    </div>
+    <div class="search"><svg data-lucide="search"></svg><input type="search" data-search="#dir" placeholder="Cari agensi atau bantuan" aria-label="Cari agensi"></div>
+  </div>
+  <p class="result-n" data-result="#dir" data-unit="agensi"></p>
+
+  <div id="dir">
+    <details class="agc" data-cat="tunai" data-for="warga oku tunggal b40"><summary><span class="lg">JKM</span><div><h3>Jabatan Kebajikan Masyarakat</h3><small>Persekutuan · pejabat daerah Port Dickson</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Bantuan bulanan untuk warga emas, OKU, kanak-kanak dan keluarga miskin.</p></div><div><h4>Cara memohon</h4><p>Di pejabat JKM daerah atau melalui portal rasmi.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, bukti pendapatan, dokumen perubatan jika berkaitan.</p></div><div class="full"><a class="btn sm line" href="https://www.jkm.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a><a class="btn sm" href="https://wa.me/60172787585" target="_blank" rel="noopener">Minta bantu isi borang</a></div></div></details>
+    <details class="agc" data-cat="zakat tunai" data-for="islam b40 sakit sekolah tunggal"><summary><span class="lg">MAINS</span><div><h3>Majlis Agama Islam Negeri Sembilan</h3><small>Negeri · Baitulmal</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Zakat untuk asnaf: sara hidup, perubatan, pendidikan dan kecemasan.</p></div><div><h4>Cara memohon</h4><p>Di pejabat zakat daerah atau Baitulmal MAINS.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, bukti pendapatan, surat sokongan ketua kampung atau imam.</p></div><div class="full"><a class="btn sm line" href="https://www.mains.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a><a class="btn sm" href="https://wa.me/60172787585" target="_blank" rel="noopener">Minta bantu isi borang</a></div></div></details>
+    <details class="agc" data-cat="tunai" data-for="b40 warga tunggal"><summary><span class="lg">STR</span><div><h3>Sumbangan Tunai Rahmah</h3><small>Persekutuan · LHDN</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Bantuan tunai berkala untuk isi rumah, warga emas dan individu bujang berpendapatan rendah.</p></div><div><h4>Cara memohon</h4><p>Permohonan dan kemas kini dalam talian di portal STR.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, maklumat pasangan dan anak, akaun bank.</p></div><div class="full"><a class="btn sm line" href="https://bantuantunai.hasil.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a><a class="btn sm" href="https://wa.me/60172787585" target="_blank" rel="noopener">Minta bantu isi borang</a></div></div></details>
+    <details class="agc" data-cat="tunai" data-for="b40"><summary><span class="lg">SARA</span><div><h3>Sumbangan Asas Rahmah</h3><small>Persekutuan · Kementerian Kewangan</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Kredit dalam MyKad untuk membeli barangan asas di kedai terpilih.</p></div><div><h4>Cara memohon</h4><p>Ikut kelayakan penerima STR. Semak status di portal rasmi.</p></div><div><h4>Dokumen biasa</h4><p>MyKad.</p></div><div class="full"><a class="btn sm line" href="https://www.sara.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+    <details class="agc" data-cat="kesihatan" data-for="b40 sakit warga"><summary><span class="lg">PeKa</span><div><h3>PeKa B40</h3><small>Persekutuan · ProtectHealth</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Saringan kesihatan percuma, bantuan alat perubatan dan insentif rawatan kanser.</p></div><div><h4>Cara memohon</h4><p>Saringan di klinik panel berdaftar.</p></div><div><h4>Dokumen biasa</h4><p>MyKad.</p></div><div class="full"><a class="btn sm line" href="https://www.pekab40.com.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+    <details class="agc" data-cat="kesihatan" data-for="sakit"><summary><span class="lg">TBP</span><div><h3>Tabung Bantuan Perubatan</h3><small>Persekutuan · Kementerian Kesihatan</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Pembiayaan rawatan dan alat perubatan untuk pesakit kurang mampu di hospital kerajaan.</p></div><div><h4>Cara memohon</h4><p>Melalui pegawai kerja sosial perubatan di hospital.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, laporan perubatan, bukti pendapatan.</p></div><div class="full"><a class="btn sm line" href="https://www.moh.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+    <details class="agc" data-cat="pekerja" data-for="kerja oku"><summary><span class="lg">SOCSO</span><div><h3>PERKESO</h3><small>Persekutuan</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Faedah hilang upaya, bencana kerja, pencen ilat dan Sistem Insurans Pekerjaan.</p></div><div><h4>Cara memohon</h4><p>Di pejabat PERKESO atau portal rasmi.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, dokumen majikan, laporan perubatan.</p></div><div class="full"><a class="btn sm line" href="https://www.perkeso.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+    <details class="agc" data-cat="pendidikan" data-for="sekolah"><summary><span class="lg">BAP</span><div><h3>Bantuan Awal Persekolahan</h3><small>Persekutuan · Kementerian Pendidikan</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Bantuan tunai untuk murid sekolah.</p></div><div><h4>Cara memohon</h4><p>Disalurkan melalui pihak sekolah.</p></div><div><h4>Dokumen biasa</h4><p>Diuruskan oleh sekolah.</p></div><div class="full"><a class="btn sm line" href="https://www.moe.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+    <details class="agc" data-cat="tunai" data-for="b40"><summary><span class="lg">eKasih</span><div><h3>eKasih</h3><small>Persekutuan · ICU JPM</small></div><span class="mtag">Mungkin layak</span><span class="chev"><svg data-lucide="chevron-down"></svg></span></summary>
+      <div class="body"><div><h4>Bantuan</h4><p>Pangkalan data kemiskinan nasional. Pendaftaran membuka laluan kepada pelbagai bantuan lain.</p></div><div><h4>Cara memohon</h4><p>Melalui pejabat daerah atau JKM.</p></div><div><h4>Dokumen biasa</h4><p>MyKad, maklumat isi rumah.</p></div><div class="full"><a class="btn sm line" href="https://ekasih.icu.gov.my" target="_blank" rel="noopener">Portal rasmi <svg data-lucide="arrow-up-right"></svg></a></div></div></details>
+  </div>
+  <div class="empty" data-empty="#dir" hidden>Tiada agensi sepadan.</div>
+  <p class="note" style="margin-top:22px">Syarat dan kadar bantuan berubah dari semasa ke semasa. Sila rujuk portal rasmi agensi untuk maklumat terkini. <span class="todo">Pautan dan butiran disemak semula sebelum laman dilancarkan.</span></p>
+</div></section>
+
+<section class="sec tight"><div class="wrap"><div class="aside" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:clamp(26px,4vw,40px)">
+  <div><h3 style="font:600 1.7rem/1.2 var(--serif)">Tak tahu nak mula dari mana?</h3><p style="margin:8px 0 0;color:var(--muted)">Sukarelawan kami boleh bantu semak kelayakan dan isi borang agensi bersama anda.</p></div>
+  <a class="btn" href="https://wa.me/60172787585" target="_blank" rel="noopener"><svg data-lucide="message-circle"></svg>WhatsApp 017-278 7585</a>
+</div></div></section>
+
+</main>
+<div id="footer"></div>
+<script src="site.js?v=4"></script>
+<script src="pages.js?v=4"></script>
+</body>
+</html>
